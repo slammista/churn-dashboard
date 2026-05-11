@@ -11,7 +11,7 @@
 
 ## 📊 Live Dashboard
 
-**[→ View Live on Vercel](https://churn-dashboard.vercel.app)**
+**[→ View Live on Vercel](https://churn-dashboard-sand.vercel.app)**
 
 ---
 
