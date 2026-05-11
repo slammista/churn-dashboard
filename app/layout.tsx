@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Telecom Churn Prediction | Matteo Aslam",
+  title: "Telecommunications Churn Prediction | Matteo Aslam",
   description: "ML-powered customer churn prediction dashboard. Gradient Boosting · AUC 0.83. Built by Matteo Aslam.",
 };
 

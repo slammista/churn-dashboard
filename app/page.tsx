@@ -103,7 +103,7 @@ export default function Dashboard() {
           <div style={{ width: 28, height: 28, borderRadius: 6, background: `linear-gradient(135deg, ${RED}, ${PURPLE})`, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 12, fontWeight: 900 }}>⟳</div>
           <span style={{ fontWeight: 700, fontSize: 14, color: WHITE }}>Churn Predictor</span>
           <span style={{ color: BORDER, fontSize: 18 }}>|</span>
-          <span style={{ color: MUTED2, fontSize: 12 }}>Telecom Customer Attrition · ML Dashboard</span>
+          <span style={{ color: MUTED2, fontSize: 12 }}>Telecommunications Customer Attrition · ML Dashboard</span>
         </div>
         <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
           <span style={{ background: `${TEAL}18`, border: `1px solid ${TEAL}44`, borderRadius: 6, padding: "3px 10px", fontSize: 11, color: TEAL }}>Gradient Boosting</span>
@@ -116,7 +116,7 @@ export default function Dashboard() {
         {/* ── HERO TITLE ── */}
         <div style={{ marginBottom: 8 }}>
           <h1 style={{ fontSize: 28, fontWeight: 900, margin: "0 0 6px", letterSpacing: "-0.8px", background: `linear-gradient(90deg, ${WHITE}, ${PURPLE})`, WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
-            Telecom Churn Prediction
+            Telecommunications Churn Prediction
           </h1>
           <p style={{ color: MUTED2, fontSize: 13, margin: 0 }}>
             {metrics.totalCustomers.toLocaleString()} synthetic customers · {metrics.churnRate}% churn rate · 3-model comparison · Feature importance analysis

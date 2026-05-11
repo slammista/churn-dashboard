@@ -1,4 +1,4 @@
-# 📡 Telecom Churn Prediction
+# 📡 Telecommunications Churn Prediction
 
 > End-to-end ML project: synthetic dataset → feature engineering → 3-model comparison → interactive Next.js dashboard.
 
@@ -18,9 +18,9 @@
 ## 🧱 Project Structure
 
 ```
-telecom-churn/          ← Python ML pipeline
+telecommunications-churn/          ← Python ML pipeline
 ├── data/
-│   └── telecom_churn.csv       # 7,043 synthetic customers
+│   └── telecommunications_churn.csv       # 7,043 synthetic customers
 ├── src/
 │   ├── generate_data.py        # Synthetic dataset generator
 │   └── churn_model.py          # Full ML pipeline + export JSON
@@ -82,7 +82,7 @@ churn-dashboard/        ← Next.js interactive dashboard
 ## 🚀 Run ML Pipeline Locally
 
 ```bash
-cd telecom-churn
+cd telecommunications-churn
 pip install -r requirements.txt
 python src/generate_data.py
 python src/churn_model.py
